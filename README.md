@@ -16,16 +16,16 @@ This article provides a first global estimate of everyday indebtedness, defined 
 | Proxy indicator | Total | Global North | Global South |
 | --- | ---: | ---: | ---: |
 | **Poverty rate** | | | |
-| Population covered (%) | 73.2 | 91.8 | 70.3 |
-| Relative estimate (%) | 24.5 | 16.9 | 26.0 |
+| Population covered (per cent) | 73.2 | 91.8 | 70.3 |
+| Relative estimate (per cent) | 24.5 | 16.9 | 26.0 |
 | Absolute estimate | 1.44 bn | 169.23 MM | 1.27 bn |
 | **Not covered by social protection** | | | |
-| Population covered (%) | 94.9 | 94.6 | 95.0 |
-| Relative estimate (%) | 42.6 | 11.0 | 47.5 |
+| Population covered (per cent) | 94.9 | 94.6 | 95.0 |
+| Relative estimate (per cent) | 42.6 | 11.0 | 47.5 |
 | Absolute estimate | 3.26 bn | 113.64 MM | 3.14 bn |
 | **Informal, consumption-oriented or non-asset-accumulating debt** | | | |
-| Population covered (%) | 96.5 | 99.8 | 96.0 |
-| Relative estimate (%) | **33.3** | **30.5** | **33.7** |
+| Population covered (per cent) | 96.5 | 99.8 | 96.0 |
+| Relative estimate (per cent) | **33.3** | **30.5** | **33.7** |
 | Absolute estimate | **2.59 bn** | **333.20 MM** | **2.25 bn** |
 
 *Note:* Population coverage refers to the share of the population for which data are available within each geographical area. Relative estimates are expressed as percentages of the population covered by each proxy, and absolute estimates as numbers of individuals (bn = billion; MM = million). The proxies are not additive and are subject to potential sources of both underestimation and overestimation.
